@@ -4,4 +4,4 @@ Assets and other credits:
 
 * Tutorial followed to parallax tilesets: https://www.youtube.com/watch?v=ku4D2jrFjt8&t=535s
 * Tile assets used (by Blarget2): https://opengameart.org/content/minimalist-pixel-tileset
-* Music:
+* Music by Jim Hall: https://freemusicarchive.org/music/jim-hall
