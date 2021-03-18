@@ -13,5 +13,5 @@
 4. Since Bartholomew is custom created it would be too time consuming to frame-by-frame animate his movement at this point in the project.
 5. I do not know how to add those, but I compromised and added a music controller with background music to Bartholomew instead.
 
-## Good feedback:
-Overall the atmosphere was praised by all playtesters, which was great as those were what I primarily tried to emphasize with my level design.
+## Positive feedback:
+Overall the atmosphere was praised by all playtesters, which was great as those were what I primarily tried to emphasize with my level design. Adding the music in after receiving the feedback also helped bolster this.
